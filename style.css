@@ -1,0 +1,485 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* navbar  */
+.navbar {
+    height: 100px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: larger;
+    /* position: fixed;
+    top: 0px; */
+}
+.navbar .ul{
+    color: white;
+}
+.navbar .nav-links{
+    list-style: none;
+    display: flex;
+    gap: 250px;
+}
+.logo{
+    font-size: xx-large;
+    color: rgb(255, 119, 173);
+}
+.sign-btn{
+    background-color: rgb(252, 171, 203);
+    height: 40px;
+    border-radius: 10px;
+    width: 100px;
+    color: black;
+}
+.sign-btn:hover{
+    background-color:rgb(255, 189, 216) ;
+}
+/* hero section  */
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 810px;
+    background-color: rgb(242, 242, 242);
+}
+.hero-img{
+    height: 400px;
+    width: 400px;
+    border: 2px solid black;
+}
+.hero-para{
+    font-size: 50px;
+    font-weight: bolder;
+    line-height: 90px;
+    
+}
+.get-started-btn{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(168, 168, 255);
+    font-size: 15px;
+    border: 2px solid black;
+    border-radius: 8px;
+}
+.get-started-btn:hover{
+    background-color:rgb(184, 184, 255); ;
+}
+/* about section  */
+#about{
+    height: 910px;
+    background-color: rgb(255, 246, 246);
+}
+#about h1{
+    text-align: center;
+    font-size: 50px;
+    text-decoration: underline;
+}
+.about-con{
+    line-height: 45px;
+    font-size: 30px;
+    margin-left: 100px;
+    padding-top: 40px;
+}
+.about-para{
+    padding-left: 100px;
+    padding-top: 50px;
+    font-size: 30px;
+    line-height: 60px;
+}
+.about-cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    text-align: center;
+    font-size: x-large;
+    padding-top: 50px;
+}
+.card{
+    height: 250px;
+    width: 450px;
+}
+.card-zibai{
+    height: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 500px;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.card-zibai:hover{
+    transform: translateY(-10px);
+}
+.card-hutao{
+    height: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 500px;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.card-hutao:hover{
+    transform: translateY(-10px);
+}
+.card-keqing{
+    height: 350px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 500px;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.card-keqing:hover{
+    transform: translateY(-10px);
+}
+
+/* service section  */
+#service{
+    height: 910px;
+    background-color: rgb(249, 232, 232);
+}
+#service h1{
+    text-align: center;
+    text-decoration: underline;
+    font-size: 45px;
+}
+.service-para{
+    margin-left: 100px;
+    margin-top: 200px;
+    font-size: 30px;
+    line-height: 45px;
+}
+.service-box{
+    display: flex;
+    justify-content: space-between;
+}
+.service-img{
+    border: 2px solid black;
+    margin-right: 100px;
+    margin-top: 80px;
+}
+.enroll-btn{
+    height: 50px;
+    width: 100px;
+    font-size: 15px;
+    border: 2px solid black;
+    border-radius: 15px;
+    background-color: rgb(170, 170, 250);
+    transition: 0.4s;
+}
+.enroll-btn:hover{
+    background-color: rgb(194, 194, 255);
+    transform: translateY(-5px);
+
+}
+/* contact section  */
+#contact{
+    height: 910px;
+    background-color: rgb(219, 255, 233);
+}
+.contact-para{
+    font-size: x-large;
+    line-height: 40px;
+    margin-top: 200px;
+    margin-left: 100px;
+}
+.contact-box{
+    display: flex;
+    justify-content: space-evenly;
+}
+.contact-img{
+    border: 2px solid black;
+    margin-top: 100px;
+}
+.contact-para input {
+    height: 30px;
+    width: 250px;
+}
+.contact-btn{
+    background-color: rgb(182, 199, 255);
+    height: 35px;
+    width: 70px;
+    border: 2px solid black;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+.contact-btn:hover{
+    transform: translateY(-3px);
+    background-color:rgb(217, 244, 244);
+}
+/* join us section  */
+.join-para{
+    margin-top: 100px;
+    margin-left: 100px;
+    line-height: 40px;
+}
+.join-para h1{
+    font-size: 60px;
+    padding-bottom: 30px;
+}
+.join-para p{
+    font-size: 25px;
+}
+.join-btn{
+    margin-top: 20px;
+    height: 35px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 8px;
+    background-color: rgb(163, 185, 255);
+}
+.join-btn:hover{
+    background-color: rgb(183, 200, 254);
+}
+#join{
+    background-color: rgb(255, 235, 211);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 910px;
+}
+.join-img{
+    margin-top: 100px;
+    height: 700px;
+    width: 700px;
+    border: 2px solid black;
+    
+}
+/* =========================
+   Footer Section
+========================= */
+
+.footer {
+    background-color: #000;
+    color: white;
+    padding: 60px 0 20px;
+    font-family: Arial, sans-serif;
+}
+
+.footer-box {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h2 {
+    color: rgb(255, 119, 173);
+    margin-bottom: 15px;
+}
+
+.footer-section h3 {
+    margin-bottom: 15px;
+    color: rgb(255, 189, 216);
+}
+
+.footer-section p {
+    line-height: 25px;
+    font-size: 16px;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: rgb(255, 119, 173);
+    padding-left: 5px;
+}
+
+/* Bottom bar */
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid gray;
+    padding-top: 15px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablet & Mobile */
+@media (max-width: 900px) {
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    /* Hero Section */
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero-para {
+        font-size: 32px;
+        line-height: 50px;
+    }
+
+    .hero-img {
+        width: 90%;
+        height: auto;
+        margin-top: 25px;
+    }
+
+    /* About Cards */
+    .about-cards {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .card {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-zibai,
+    .card-hutao,
+    .card-keqing {
+        width: 90%;
+    }
+
+    /* Service Section */
+    .service-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .service-para {
+        margin: 40px 20px;
+    }
+
+    .service-img {
+        width: 90%;
+        height: auto;
+        margin: auto;
+    }
+
+    /* Contact Section */
+    .contact-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-para {
+        margin: 40px 20px;
+    }
+
+    .contact-img {
+        width: 90%;
+        height: auto;
+        margin: auto;
+    }
+
+    /* Join Section */
+    #join {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .join-para {
+        margin: 20px;
+    }
+
+    .join-img {
+        width: 90%;
+        height: auto;
+        margin-top: 30px;
+    }
+
+    /* Footer */
+    .footer-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+
+/* Small Mobile Phones */
+@media (max-width: 480px) {
+
+    .hero-para {
+        font-size: 26px;
+        line-height: 40px;
+    }
+
+    #about h1,
+    #service h1 {
+        font-size: 32px;
+    }
+
+    .about-para,
+    .about-con,
+    .service-para,
+    .join-para p {
+        font-size: 18px;
+    }
+
+    .join-para h1 {
+        font-size: 36px;
+    }
+
+    .sign-btn,
+    .get-started-btn,
+    .enroll-btn,
+    .join-btn,
+    .contact-btn {
+        width: 120px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    input {
+        width: 90%;
+    }
+
+}
+
+
+
